@@ -1,0 +1,1100 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Andhika Geovanie Putra — Pendidikan Agama Islam &amp; Visual Artist</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    // Konfigurasi tema Tailwind CSS untuk nuansa gelap modern minimalis
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Inter"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif'],
+          },
+          colors: {
+            void: '#07080c',
+            surface: '#0d1017',
+            card: '#111520',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    /* Latar belakang utama gelap dengan pencahayaan radial lembut dan pola grid halus */
+    body {
+      background-color: #07080c;
+      color: #e2e8f0;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(245, 158, 11, 0.08), transparent 38%),
+        radial-gradient(circle at 85% 25%, rgba(45, 212, 191, 0.08), transparent 40%),
+        radial-gradient(circle at 50% 85%, rgba(245, 158, 11, 0.05), transparent 45%);
+      overflow-x: hidden;
+    }
+
+    .bg-grid-pattern {
+      background-size: 44px 44px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    }
+
+    /* Kartu dengan garis tepi bercahaya halus (subtle glowing border) */
+    .glow-card {
+      position: relative;
+      background: linear-gradient(145deg, rgba(17, 21, 32, 0.86), rgba(11, 14, 22, 0.94));
+      border: 1px solid rgba(255, 255, 255, 0.09);
+      box-shadow:
+        0 0 0 1px rgba(45, 212, 191, 0.04),
+        0 10px 30px -12px rgba(0, 0, 0, 0.75),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.07);
+      backdrop-filter: blur(12px);
+      transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 0.35s ease,
+                  box-shadow 0.35s ease;
+    }
+
+    .glow-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(245, 158, 11, 0.38);
+      box-shadow:
+        0 0 24px -4px rgba(245, 158, 11, 0.16),
+        0 0 36px -8px rgba(45, 212, 191, 0.14),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.14);
+    }
+
+    /* Bingkai foto dan elemen unggulan dengan efek tepi bercahaya */
+    .glow-frame {
+      position: relative;
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      box-shadow:
+        0 0 35px -6px rgba(245, 158, 11, 0.22),
+        0 0 50px -12px rgba(45, 212, 191, 0.2),
+        inset 0 0 20px rgba(255, 255, 255, 0.04);
+    }
+
+    .glow-frame::before {
+      content: "";
+      position: absolute;
+      inset: -1px;
+      border-radius: inherit;
+      padding: 1px;
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.65), rgba(45, 212, 191, 0.45), rgba(255, 255, 255, 0.08));
+      -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+      -webkit-mask-composite: xor;
+      mask-composite: exclude;
+      pointer-events: none;
+    }
+
+    /* Tombol CTA utama dengan efek cahaya */
+    .btn-glow {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      box-shadow: 0 0 24px -4px rgba(245, 158, 11, 0.5);
+      transition: all 0.3s ease;
+    }
+
+    .btn-glow:hover {
+      box-shadow: 0 0 34px -2px rgba(245, 158, 11, 0.75);
+      transform: translateY(-1px);
+    }
+
+    /* Animasi kemunculan bagian saat scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Scrollbar kustom minimalis */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #07080c;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #1e293b;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #334155;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-amber-500/30 selection:text-amber-200 bg-grid-pattern">
+
+  <!-- =========================================================
+       NAVBAR STICKY
+  ========================================================== -->
+  <header class="sticky top-0 z-40 border-b border-white/[0.07] bg-[#07080c]/85 backdrop-blur-xl">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#beranda" class="flex items-center gap-2.5 group rounded-xl">
+        <span class="w-9 h-9 rounded-xl bg-gradient-to-br from-amber-500/20 to-teal-400/20 border border-amber-400/40 flex items-center justify-center font-display font-bold text-amber-300 shadow-[0_0_15px_rgba(245,158,11,0.2)] group-hover:border-amber-300 transition">
+          AG
+        </span>
+        <span class="font-display font-semibold tracking-tight text-slate-100 text-sm sm:text-base">
+          Andhika<span class="text-amber-400">.</span>
+        </span>
+      </a>
+
+      <!-- Navigasi Desktop -->
+      <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-5 text-sm text-slate-400">
+        <a href="#beranda" class="hover:text-amber-300 transition">Beranda</a>
+        <a href="#tentang" class="hover:text-amber-300 transition">Tentang</a>
+        <a href="#pendidikan" class="hover:text-amber-300 transition">Pendidikan</a>
+        <a href="#pengalaman" class="hover:text-amber-300 transition">Pengalaman</a>
+        <a href="#prestasi" class="hover:text-amber-300 transition">Prestasi</a>
+        <a href="#publikasi" class="hover:text-amber-300 transition">Publikasi</a>
+        <a href="#keahlian" class="hover:text-amber-300 transition">Keahlian</a>
+        <a href="#sertifikasi" class="hover:text-amber-300 transition">Sertifikasi</a>
+        <a href="#kontak" class="hover:text-amber-300 transition">Kontak</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="mailto:andhikageovanieputra@gmail.com"
+           class="hidden sm:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-semibold text-slate-950 btn-glow">
+          <span>Hubungi Saya</span>
+        </a>
+        <!-- Tombol Menu Mobile -->
+        <button id="mobileMenuBtn" type="button" aria-label="Buka Menu Navigasi"
+                class="lg:hidden p-3 rounded-xl border border-white/10 bg-white/[0.03] text-slate-200 hover:border-amber-400/40 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Dropdown Mobile -->
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-white/[0.07] bg-[#0a0c12]/95 px-4 py-4">
+      <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-sm text-slate-300">
+        <a href="#beranda" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-white/5">Beranda</a>
+        <a href="#tentang" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-white/5">Tentang Saya</a>
+        <a href="#pendidikan" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-white/5">Pendidikan</a>
+        <a href="#pengalaman" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-white/5">Pengalaman</a>
+        <a href="#prestasi" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-white/5">Prestasi</a>
+        <a href="#publikasi" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-white/5">Publikasi</a>
+        <a href="#keahlian" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-white/5">Keahlian</a>
+        <a href="#sertifikasi" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-white/5">Sertifikasi</a>
+        <a href="#kontak" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-white/5">Kontak</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 sm:px-6">
+
+    <!-- =========================================================
+         1. BERANDA (HOME / INTRODUCTION)
+    ========================================================== -->
+    <section id="beranda" class="pt-12 pb-20 md:pt-20 md:pb-28">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Kolom Teks Pengenalan -->
+        <div class="lg:col-span-7 space-y-6">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full border border-teal-400/30 bg-teal-400/[0.07] text-teal-300 text-xs font-medium shadow-[0_0_20px_rgba(45,212,191,0.12)]">
+            <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+            <span>Portofolio Akademik &amp; Seni Visual</span>
+          </div>
+
+          <div class="space-y-3">
+            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12]">
+              Andhika Geovanie <span class="bg-gradient-to-r from-amber-300 via-amber-400 to-teal-300 bg-clip-text text-transparent">Putra</span>
+            </h1>
+            <p class="text-base sm:text-lg font-medium text-amber-300/90">
+              Mahasiswa S1 Pendidikan Agama Islam &amp; Visual Artist (Seni Rupa)
+            </p>
+          </div>
+
+          <p class="text-slate-300/90 text-base sm:text-lg leading-relaxed max-w-2xl">
+            Menjelajahi ruang pertemuan antara kajian Pendidikan Agama Islam, seni rupa, dan riset ilmiah melalui karya visual serta tulisan akademik.
+          </p>
+
+          <!-- Tombol CTA Utama & Sekunder -->
+          <div class="flex flex-wrap items-center gap-4 pt-2">
+            <a href="mailto:andhikageovanieputra@gmail.com"
+               class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl text-sm font-semibold text-slate-950 btn-glow">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+              </svg>
+              <span>Hubungi Saya</span>
+            </a>
+
+            <a href="#publikasi"
+               class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-medium text-slate-200 border border-white/15 bg-white/[0.03] hover:border-teal-400/50 hover:bg-teal-400/[0.06] hover:text-teal-200 transition shadow-[0_0_20px_rgba(45,212,191,0.06)]">
+              <span>Lihat Publikasi &amp; Pengalaman</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+          </div>
+
+          <!-- Ringkasan Singkat Dua Kolom -->
+          <div class="grid grid-cols-2 gap-3 sm:gap-4 pt-4 max-w-md">
+            <div class="glow-card rounded-2xl p-4 text-center">
+              <div class="font-display text-xl sm:text-2xl font-bold text-amber-300">4</div>
+              <div class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Publikasi &amp; Buku</div>
+            </div>
+            <div class="glow-card rounded-2xl p-4 text-center">
+              <div class="font-display text-xl sm:text-2xl font-bold text-teal-300">2+</div>
+              <div class="text-[11px] sm:text-xs text-slate-400 mt-0.5">Pameran Seni</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kolom Foto Profesional Statis dengan Bingkai Bercahaya -->
+        <div class="lg:col-span-5 flex justify-center">
+          <div class="w-full max-w-sm">
+            <div class="glow-frame rounded-3xl p-3 bg-[#0c0f17]/90 backdrop-blur-xl">
+              <div class="relative aspect-[4/5] w-full rounded-2xl overflow-hidden bg-gradient-to-b from-slate-800/80 to-slate-950 border border-white/10 group">
+                <img id="heroPhoto"
+                     src="fotogeo.png"
+                     alt="Foto Profesional Andhika Geovanie Putra"
+                     onerror="this.classList.add('hidden'); document.getElementById('heroPhotoFallback').classList.remove('hidden');"
+                     class="w-full h-full object-cover object-[50%_40%] transition duration-500 group-hover:scale-[1.02]" />
+
+                <!-- Fallback Elegan Jika File foto-profil.jpg Belum Ditempatkan -->
+                <div id="heroPhotoFallback" class="hidden w-full h-full flex flex-col items-center justify-center p-6 text-center bg-[radial-gradient(circle_at_top,rgba(245,158,11,0.16),transparent_60%),linear-gradient(180deg,#121725_0%,#090b10_100%)]">
+                  <div class="w-24 h-24 rounded-full border border-amber-400/40 bg-amber-400/10 flex items-center justify-center mb-4 shadow-[0_0_25px_rgba(245,158,11,0.2)]">
+                    <svg class="w-11 h-11 text-amber-300/90" fill="none" stroke="currentColor" stroke-width="1.4" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 6a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0zM4.501 20.118a7.5 7.5 0 0114.998 0A17.933 17.933 0 0112 21.75c-2.676 0-5.216-.584-7.499-1.632z" />
+                    </svg>
+                  </div>
+                  <p class="font-display text-sm font-semibold text-slate-100">Andhika Geovanie Putra</p>
+                  <p class="text-xs text-slate-400 mt-1 max-w-[220px]">
+                    Letakkan file <span class="text-amber-300">foto-profil.jpg</span> di folder yang sama dengan <span class="text-amber-300">index.html</span>.
+                  </p>
+                </div>
+
+                <!-- Overlay Label Bawah Foto -->
+                <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-[#07080c] via-[#07080c]/85 to-transparent">
+                  <p class="text-xs font-semibold text-white">Andhika Geovanie Putra</p>
+                  <p class="text-[11px] text-teal-300">Pendidikan Agama Islam &amp; Visual Artist</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         2. TENTANG SAYA (ABOUT ME)
+    ========================================================== -->
+    <section id="tentang" class="py-16 md:py-20 reveal">
+      <div class="mb-8">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400">01 / Profil</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Tentang Saya</h2>
+      </div>
+
+      <div class="glow-card rounded-3xl p-6 sm:p-8 md:p-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <div class="lg:col-span-8 space-y-5 text-slate-300 leading-relaxed text-sm sm:text-base">
+            <p>
+              Perjalanan saya bertumbuh di antara dua dunia yang saling melengkapi yaitu kajian akademik dan seni rupa. Saat ini saya aktif menempuh pendidikan S1 Pendidikan Agama Islam di UIN Suska Riau, setelah sebelumnya menjalani masa sekolah di MIN 3 Pekanbaru, MTsN 3 Pekanbaru, dan SMAN 14 Pekanbaru. Jiwa kreatif saya sudah terasah sejak kecil lewat berbagai lomba menggambar, yang kemudian berkembang menjadi ketertarikan kuat pada dunia seni visual.
+            </p>
+            <p>
+              Selain berkarya di ranah seni rupa, saya memiliki ketertarikan mendalam pada penelitian dan penulisan artikel ilmiah, khususnya di bidang Pendidikan Islam dan filsafat. Bagiku, gagasan filosofis, nilai keislaman, dan ekspresi visual sama-sama punya kekuatan untuk menggerakkan cara pandang—entah lewat tulisan yang argumentatif maupun karya yang bercerita secara visual.
+            </p>
+            <p>
+              Ke depan, saya ingin terus bertumbuh menjadi pribadi yang kuat, bijaksana, dan mampu menghadirkan dampak positif bagi lingkungan sekitar—melalui karya, gagasan, dan kontribusi nyata.
+            </p>
+          </div>
+
+          <div class="lg:col-span-4 space-y-4">
+            <div class="rounded-2xl border border-amber-400/20 bg-amber-400/[0.04] p-5">
+              <h3 class="font-display text-sm font-semibold text-amber-300 uppercase tracking-wider mb-2">Fokus Keilmuan</h3>
+              <ul class="space-y-2 text-sm text-slate-300">
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                  <span>Pendidikan Agama Islam</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-amber-400"></span>
+                  <span>Kajian Filsafat &amp; Karakter</span>
+                </li>
+                <li class="flex items-center gap-2">
+                  <span class="w-1.5 h-1.5 rounded-full bg-teal-400"></span>
+                  <span>Seni Rupa &amp; Ekspresi Visual</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="rounded-2xl border border-teal-400/20 bg-teal-400/[0.04] p-5">
+              <h3 class="font-display text-sm font-semibold text-teal-300 uppercase tracking-wider mb-2">Visi Pengembangan Diri</h3>
+              <p class="text-sm text-slate-300 leading-relaxed">
+                Menjadi pribadi yang kuat, bijaksana, dan mampu menghadirkan dampak positif melalui karya, gagasan, dan kontribusi nyata.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. RIWAYAT PENDIDIKAN (EDUCATION)
+    ========================================================== -->
+    <section id="pendidikan" class="py-16 md:py-20 reveal">
+      <div class="mb-10">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-teal-400">02 / Akademik</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Riwayat Pendidikan</h2>
+      </div>
+
+      <div class="relative pl-6 sm:pl-8 border-l border-amber-400/30 space-y-6">
+        <!-- Item 1: Perguruan Tinggi -->
+        <div class="relative glow-card rounded-2xl p-6">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-7 w-3.5 h-3.5 rounded-full bg-amber-400 shadow-[0_0_14px_rgba(245,158,11,0.9)] ring-4 ring-[#07080c]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/30">
+              2023 – Sekarang (Target lulus: 2027)
+            </span>
+            <span class="text-xs text-teal-300 font-medium">Perguruan Tinggi</span>
+          </div>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-white">
+            Universitas Islam Negeri Sultan Syarif Kasim Riau (UIN Suska Riau)
+          </h3>
+          <p class="text-sm text-slate-300 mt-1">S1 Pendidikan Agama Islam</p>
+        </div>
+
+        <!-- Item 2: SMA -->
+        <div class="relative glow-card rounded-2xl p-6">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-7 w-3.5 h-3.5 rounded-full bg-teal-400 shadow-[0_0_12px_rgba(45,212,191,0.8)] ring-4 ring-[#07080c]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-white/5 text-slate-300 border border-white/10">
+              2020 – 2023
+            </span>
+            <span class="text-xs text-slate-400">Sekolah Menengah Atas</span>
+          </div>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-white">
+            Sekolah Menengah Atas Negeri 14 Pekanbaru (SMAN 14 Pekanbaru)
+          </h3>
+          <p class="text-sm text-slate-300 mt-1">Ilmu Pengetahuan Sosial (IPS)</p>
+          <div class="mt-3 inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-amber-500/10 border border-amber-400/25 text-xs text-amber-200">
+            <span>★ Prestasi: Meraih peringkat 3 besar selama 2 tahun berturut-turut.</span>
+          </div>
+        </div>
+
+        <!-- Item 3: MTs -->
+        <div class="relative glow-card rounded-2xl p-6">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-7 w-3.5 h-3.5 rounded-full bg-slate-500 ring-4 ring-[#07080c]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-white/5 text-slate-300 border border-white/10">
+              2017 – 2020
+            </span>
+            <span class="text-xs text-slate-400">Madrasah Tsanawiyah</span>
+          </div>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-white">
+            Madrasah Tsanawiyah Negeri 3 Pekanbaru (MTsN 3 Pekanbaru)
+          </h3>
+          <p class="text-sm text-slate-300 mt-1">Kelas VII (peminatan Biologi; sistem peminatan ditiadakan setelahnya)</p>
+          <div class="mt-3 inline-flex items-center gap-2 px-3 py-1.5 rounded-xl bg-teal-500/10 border border-teal-400/25 text-xs text-teal-200">
+            <span>★ Prestasi: Meraih peringkat 5 besar hingga 3 besar setiap semester.</span>
+          </div>
+        </div>
+
+        <!-- Item 4: MI -->
+        <div class="relative glow-card rounded-2xl p-6">
+          <span class="absolute -left-[31px] sm:-left-[39px] top-7 w-3.5 h-3.5 rounded-full bg-slate-600 ring-4 ring-[#07080c]"></span>
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+            <span class="px-3 py-1 rounded-full text-xs font-medium bg-white/5 text-slate-300 border border-white/10">
+              2011 – 2017
+            </span>
+            <span class="text-xs text-slate-400">Madrasah Ibtidaiyah</span>
+          </div>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-white">
+            Madrasah Ibtidaiyah Negeri 3 Pekanbaru (MIN 3 Pekanbaru)
+          </h3>
+          <p class="text-sm text-slate-300 mt-1">Madrasah Ibtidaiyah (SD Sederajat)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PENGALAMAN (EXPERIENCE) + SERTIFIKAT TSCS 4
+    ========================================================== -->
+    <section id="pengalaman" class="py-16 md:py-20 reveal">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400">03 / Rekam Jejak</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Pengalaman</h2>
+        </div>
+
+        <!-- Tab Filter Kategori Pengalaman -->
+        <div class="flex flex-wrap gap-2" id="expFilters" role="tablist" aria-label="Filter Kategori Pengalaman">
+          <button type="button" data-filter="all" class="exp-tab active px-3.5 py-2 rounded-xl text-xs font-semibold border border-amber-400/50 bg-amber-400/15 text-amber-200 transition">
+            Semua
+          </button>
+          <button type="button" data-filter="akademik" class="exp-tab px-3.5 py-2 rounded-xl text-xs font-medium border border-white/10 bg-white/[0.03] text-slate-300 hover:border-white/25 transition">
+            Mengajar &amp; Akademik
+          </button>
+          <button type="button" data-filter="seni" class="exp-tab px-3.5 py-2 rounded-xl text-xs font-medium border border-white/10 bg-white/[0.03] text-slate-300 hover:border-white/25 transition">
+            Pameran &amp; Kreatif
+          </button>
+          <button type="button" data-filter="riset" class="exp-tab px-3.5 py-2 rounded-xl text-xs font-medium border border-white/10 bg-white/[0.03] text-slate-300 hover:border-white/25 transition">
+            Riset &amp; Kepenulisan
+          </button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="experienceGrid">
+
+        <!-- 1. Guru Praktik / PLP -->
+        <article class="exp-card glow-card rounded-2xl p-6 flex flex-col justify-between" data-category="akademik">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/25">
+                Mengajar &amp; Akademik
+              </span>
+              <span class="text-xs text-slate-400">September – November 2026</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              Guru Praktik / PLP — Pendidikan Agama Islam
+            </h3>
+            <p class="text-xs font-medium text-teal-300 mt-1">SMK Migas Bumi Melayu Riau</p>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Melaksanakan Pengenalan Lapangan Persekolahan (PLP) / praktik mengajar mata pelajaran Pendidikan Agama Islam di SMK Migas Bumi Melayu Riau.
+            </p>
+          </div>
+        </article>
+
+        <!-- 2. Presenter TSCS 4 -->
+        <article class="exp-card glow-card rounded-2xl p-6 flex flex-col justify-between border-amber-400/30" data-category="akademik">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/25">
+                International Conference
+              </span>
+              <span class="text-xs text-slate-400">November 2025</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              Presenter — International Conference (Tarbiyah Suska Conference Series 4 / TSCS 4)
+            </h3>
+            <p class="text-xs font-medium text-teal-300 mt-1">Pemateri Seminar Internasional</p>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Mempresentasikan makalah bertema filsafat aliran <em class="text-slate-200">perennialism</em> dan <em class="text-slate-200">reconstructionism</em> dalam membentuk karakter Gen Z.
+            </p>
+          </div>
+
+          <div class="mt-5 pt-4 border-t border-white/[0.08] flex flex-wrap items-center justify-between gap-3">
+            <button id="openCertModalBtn" type="button"
+                    class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl text-xs font-semibold bg-gradient-to-r from-amber-500/20 to-teal-500/20 text-amber-200 border border-amber-400/40 hover:border-amber-300 hover:shadow-[0_0_20px_rgba(245,158,11,0.25)] transition">
+              <svg class="w-4 h-4 text-amber-300" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
+              </svg>
+              <span>Lihat Sertifikat TSCS 4</span>
+            </button>
+            <span class="text-[11px] text-slate-400">TSCS 4 • 2025</span>
+          </div>
+        </article>
+
+        <!-- 3. Tim Akreditasi -->
+        <article class="exp-card glow-card rounded-2xl p-6 flex flex-col justify-between" data-category="akademik">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/25">
+                Mengajar &amp; Akademik
+              </span>
+              <span class="text-xs text-slate-400">2026</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              Tim Akreditasi — Bidang Tracer Study Program Studi PAI
+            </h3>
+            <p class="text-xs font-medium text-teal-300 mt-1">UIN Suska Riau</p>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Berperan dalam mendukung penyusunan dan pendataan <em class="text-slate-200">tracer study</em> untuk kebutuhan akreditasi Program Studi Pendidikan Agama Islam.
+            </p>
+          </div>
+        </article>
+
+        <!-- 4. Juri Lomba Mewarnai -->
+        <article class="exp-card glow-card rounded-2xl p-6 flex flex-col justify-between" data-category="akademik seni">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-teal-400/15 text-teal-300 border border-teal-400/25">
+                Penjurian &amp; Kreatif
+              </span>
+              <span class="text-xs text-slate-400">MIN 1 Kampar</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              Juri Lomba Mewarnai Tingkat SD
+            </h3>
+            <p class="text-xs font-medium text-teal-300 mt-1">MIN 1 Kampar</p>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Bertugas sebagai juri perlombaan mewarnai untuk siswa tingkat Sekolah Dasar / Madrasah Ibtidaiyah di MIN 1 Kampar.
+            </p>
+          </div>
+        </article>
+
+        <!-- 5. Exhibitor Seni Rupa -->
+        <article class="exp-card glow-card rounded-2xl p-6 flex flex-col justify-between" data-category="seni">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-teal-400/15 text-teal-300 border border-teal-400/25">
+                Pameran &amp; Kreatif
+              </span>
+              <span class="text-xs text-slate-400">Februari 2026</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              Exhibitor Seni Rupa (Karya Individual &amp; Kolektif)
+            </h3>
+            <p class="text-xs font-medium text-amber-300 mt-1">Pameran "Liminality: Move On"</p>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Menampilkan karya seni rupa baik secara individual maupun kolektif pada pameran "Liminality: Move On".
+            </p>
+          </div>
+        </article>
+
+        <!-- 6. Exhibitor Fotografi -->
+        <article class="exp-card glow-card rounded-2xl p-6 flex flex-col justify-between" data-category="seni">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-teal-400/15 text-teal-300 border border-teal-400/25">
+                Pameran &amp; Kreatif
+              </span>
+              <span class="text-xs text-slate-400">Januari 2026</span>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">
+              Exhibitor Fotografi
+            </h3>
+            <p class="text-xs font-medium text-amber-300 mt-1">Golden Hour</p>
+            <p class="text-sm text-slate-300 mt-3 leading-relaxed">
+              Berpartisipasi sebagai exhibitor fotografi pada event Golden Hour.
+            </p>
+          </div>
+        </article>
+
+        <!-- 7. Riset & Kepenulisan -->
+        <article class="exp-card glow-card rounded-2xl p-6 md:col-span-2" data-category="riset">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-purple-400/15 text-purple-200 border border-purple-400/25">
+              Riset &amp; Kepenulisan
+            </span>
+            <span class="text-xs text-slate-400">2025 – 2026</span>
+          </div>
+          <h3 class="font-display text-lg font-bold text-white">
+            Peneliti &amp; Penulis Karya Ilmiah
+          </h3>
+          <p class="text-sm text-slate-300 mt-2 leading-relaxed">
+            Menyusun 3 karya tulis ilmiah (jurnal &amp; prosiding) serta 1 buku kolaborasi bertema pendidikan karakter dalam perspektif pendidikan Islam.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. PRESTASI DAN PENGHARGAAN (ACHIEVEMENTS)
+    ========================================================== -->
+    <section id="prestasi" class="py-16 md:py-20 reveal">
+      <div class="mb-10">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-teal-400">04 / Pencapaian</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Prestasi dan Penghargaan</h2>
+      </div>
+
+      <div class="max-w-xl">
+        <div class="glow-card rounded-2xl p-6 sm:p-7 border-amber-400/35 bg-gradient-to-b from-amber-500/[0.08] to-transparent">
+          <div class="w-11 h-11 rounded-2xl bg-amber-400/15 border border-amber-400/35 flex items-center justify-center text-amber-300 mb-4 shadow-[0_0_20px_rgba(245,158,11,0.25)]">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.503-1.125-1.125-1.125h-.871M7.5 18.75v-3.375c0-.621.504-1.125 1.125-1.125h.872m5.007 0H9.497m5.007 0a7.454 7.454 0 01-.982-3.172M9.497 14.25a7.454 7.454 0 00.981-3.172M5.25 4.236c-.982.143-1.954.317-2.916.52A6.003 6.003 0 007.73 9.728M5.25 4.236V4.5c0 2.108.966 3.99 2.48 5.228M5.25 4.236V2.721C7.456 2.41 9.71 2.25 12 2.25c2.291 0 4.545.16 6.75.47v1.516M7.73 9.728a6.726 6.726 0 002.748 1.35m8.272-6.842V4.5c0 2.108-.966 3.99-2.48 5.228m2.48-5.492a46.32 46.32 0 012.916.52 6.003 6.003 0 01-5.395 4.972m0 0a6.726 6.726 0 01-2.749 1.35m0 0a6.772 6.772 0 01-3.044 0" />
+            </svg>
+          </div>
+          <span class="text-xs font-semibold text-amber-300">2026 • Tingkat Kota Pekanbaru</span>
+          <h3 class="font-display text-xl font-bold text-white mt-1">
+            Juara 2 Lomba Poster Tingkat Kota Pekanbaru (2026)
+          </h3>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. PUBLIKASI DAN KARYA ILMIAH (PUBLICATIONS)
+    ========================================================== -->
+    <section id="publikasi" class="py-16 md:py-20 reveal">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400">05 / Karya Ilmiah</span>
+          <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Publikasi dan Karya Ilmiah</h2>
+        </div>
+
+        <a href="https://scholar.google.com/citations?user=fJPsG5YAAAAJ&amp;hl=id"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold border border-teal-400/40 bg-teal-400/10 text-teal-200 hover:bg-teal-400/20 hover:shadow-[0_0_20px_rgba(45,212,191,0.2)] transition self-start sm:self-auto">
+          <span>Profil Google Scholar</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+          </svg>
+        </a>
+      </div>
+
+      <div class="space-y-8">
+        <!-- Buku -->
+        <div>
+          <h3 class="font-display text-sm font-semibold uppercase tracking-wider text-amber-300 mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+            <span>Buku</span>
+          </h3>
+          <div class="glow-card rounded-2xl p-6 border-amber-400/25">
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+              <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/25">
+                Buku • 2026
+              </span>
+              <span class="text-xs text-slate-400">PT. Sonpedia Publishing Indonesia</span>
+            </div>
+            <h4 class="font-display text-lg font-bold text-white">
+              Pendidikan Karakter dalam Perspektif Pendidikan Islam (2026)
+            </h4>
+            <p class="text-xs sm:text-sm text-slate-300 mt-2">
+              N Azizah, IZ Pratama, <strong class="text-amber-300">AG Putra</strong>, F Alfayyadh, PR Prasistyo, AR Kurniawan, dkk. — <em class="text-slate-400">PT. Sonpedia Publishing Indonesia</em>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Artikel Jurnal & Prosiding -->
+        <div>
+          <h3 class="font-display text-sm font-semibold uppercase tracking-wider text-teal-300 mb-4 flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+            <span>Artikel Jurnal &amp; Prosiding</span>
+          </h3>
+
+          <div class="space-y-4">
+            <div class="glow-card rounded-2xl p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-teal-400/15 text-teal-300 border border-teal-400/25">
+                  Jurnal • 2026
+                </span>
+                <span class="text-xs text-slate-400">Ikhtisar: Jurnal Pengetahuan Islam</span>
+              </div>
+              <h4 class="font-display text-base sm:text-lg font-bold text-white">
+                Media Sosial sebagai Sarana Edukasi PAI: Inovasi Pembelajaran di Tengah Budaya Digital Siswa (2026)
+              </h4>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2">
+                <strong class="text-amber-300">AG Putra</strong>, MC Umam, HP Sari — <em class="text-slate-400">Ikhtisar: Jurnal Pengetahuan Islam</em>, Vol. 6 No. 1, hlm. 15–26.
+              </p>
+            </div>
+
+            <div class="glow-card rounded-2xl p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-teal-400/15 text-teal-300 border border-teal-400/25">
+                  Prosiding • 2025
+                </span>
+                <span class="text-xs text-slate-400">Tarbiyah Suska Conference Series 4 (TSCS 4)</span>
+              </div>
+              <h4 class="font-display text-base sm:text-lg font-bold text-white">
+                Membangun Karakter Generasi Z lewat Perenialisme dan Rekonstruksionisme (2025)
+              </h4>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2">
+                <strong class="text-amber-300">AG Putra</strong>, MY Rambe, AR Kurniawan, L Novita — <em class="text-slate-400">Tarbiyah Suska Conference Series 4 (TSCS 4)</em>, Vol. 4 No. 1, hlm. 46–55.
+              </p>
+            </div>
+
+            <div class="glow-card rounded-2xl p-6">
+              <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <span class="px-2.5 py-0.5 rounded-md text-[11px] font-semibold bg-teal-400/15 text-teal-300 border border-teal-400/25">
+                  Jurnal • 2025
+                </span>
+                <span class="text-xs text-slate-400">Al-Munawwarah: Jurnal Pendidikan Islam</span>
+              </div>
+              <h4 class="font-display text-base sm:text-lg font-bold text-white">
+                Implementasi Model Pembelajaran Problem Based Learning (PBL) dalam Meningkatkan Minat dan Fokus Siswa pada Mata Pelajaran Pendidikan Agama Islam di Sekolah Menengah Kejuruan (2025)
+              </h4>
+              <p class="text-xs sm:text-sm text-slate-300 mt-2">
+                M Hayati, <strong class="text-amber-300">AG Putra</strong>, IZ Pratama, N Azizah — <em class="text-slate-400">Al-Munawwarah: Jurnal Pendidikan Islam</em>, Vol. 17 No. 2, hlm. 169–185.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. KEAHLIAN DAN KOMPETENSI (SKILLS)
+    ========================================================== -->
+    <section id="keahlian" class="py-16 md:py-20 reveal">
+      <div class="mb-10">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-teal-400">06 / Kapabilitas</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Keahlian dan Kompetensi</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Keahlian Utama -->
+        <div class="glow-card rounded-2xl p-6 border-amber-400/30">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-amber-400/15 border border-amber-400/30 flex items-center justify-center text-amber-300">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9.53 16.122a3 3 0 00-5.78 1.128 2.25 2.25 0 01-2.4 2.245 4.5 4.5 0 008.4-2.245c0-.399-.078-.78-.22-1.128zm0 0a15.998 15.998 0 003.388-1.62m-5.043-.025a15.994 15.994 0 011.622-3.395m3.42 3.42a15.995 15.995 0 004.764-4.648l3.876-5.814a1.151 1.151 0 00-1.597-1.597L14.146 6.32a15.996 15.996 0 00-4.649 4.763m3.42 3.42a6.776 6.776 0 00-3.42-3.42" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">Keahlian Utama</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-400/15 text-amber-200 border border-amber-400/30">
+              Islamic Education (Pendidikan Islam)
+            </span>
+            <span class="px-3.5 py-2 rounded-xl text-xs font-semibold bg-amber-400/15 text-amber-200 border border-amber-400/30">
+              Seni Rupa (Visual Art)
+            </span>
+          </div>
+        </div>
+
+        <!-- Perangkat & Digital -->
+        <div class="glow-card rounded-2xl p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-teal-400/15 border border-teal-400/30 flex items-center justify-center text-teal-300">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25m18 0A2.25 2.25 0 0018.75 3H5.25A2.25 2.25 0 003 5.25m18 0V12a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 12V5.25" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">Perangkat &amp; Digital</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-2 rounded-xl text-xs font-medium bg-white/[0.05] text-slate-200 border border-white/10">
+              Microsoft Word
+            </span>
+            <span class="px-3.5 py-2 rounded-xl text-xs font-medium bg-white/[0.05] text-slate-200 border border-white/10">
+              Microsoft Excel
+            </span>
+            <span class="px-3.5 py-2 rounded-xl text-xs font-medium bg-white/[0.05] text-slate-200 border border-white/10">
+              Canva
+            </span>
+          </div>
+        </div>
+
+        <!-- Kompetensi Profesional -->
+        <div class="glow-card rounded-2xl p-6">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="w-10 h-10 rounded-xl bg-teal-400/15 border border-teal-400/30 flex items-center justify-center text-teal-300">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z" />
+              </svg>
+            </div>
+            <h3 class="font-display text-lg font-bold text-white">Kompetensi Profesional</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <span class="px-3.5 py-2 rounded-xl text-xs font-medium bg-white/[0.05] text-slate-200 border border-white/10">
+              Komunikasi
+            </span>
+            <span class="px-3.5 py-2 rounded-xl text-xs font-medium bg-white/[0.05] text-slate-200 border border-white/10">
+              Kerja Tim (Teamwork)
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. SERTIFIKASI DAN PELATIHAN (CERTIFICATIONS)
+    ========================================================== -->
+    <section id="sertifikasi" class="py-16 md:py-20 reveal">
+      <div class="mb-10">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400">07 / Arsip Dokumen</span>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mt-1">Sertifikasi dan Pelatihan</h2>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Kartu Sertifikat TSCS 4 -->
+        <div class="glow-card rounded-2xl p-6 flex flex-col justify-between">
+          <div>
+            <span class="px-2.5 py-1 rounded-lg text-[11px] font-semibold bg-amber-400/15 text-amber-300 border border-amber-400/25">
+              Seminar Internasional • 2025
+            </span>
+            <h3 class="font-display text-lg font-bold text-white mt-3">
+              Presenter — Tarbiyah Suska Conference Series 4 (TSCS 4)
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-300 mt-2 leading-relaxed">
+              Sertifikat kepesertaan sebagai pemateri seminar internasional pada TSCS 4 (November 2025).
+            </p>
+          </div>
+          <div class="mt-5 pt-4 border-t border-white/[0.08]">
+            <button type="button" onclick="openCertificateModal()"
+                    class="inline-flex items-center gap-2 text-xs font-semibold text-amber-300 hover:text-amber-200 transition">
+              <span>Buka Pratinjau Sertifikat TSCS 4</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6H5.25A2.25 2.25 0 003 8.25v10.5A2.25 2.25 0 005.25 21h10.5A2.25 2.25 0 0018 18.75V10.5m-10.5 6L21 3m0 0h-5.25M21 3v5.25" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Slot Placeholder Galeri Sertifikat Terpilih -->
+        <div class="glow-card rounded-2xl p-6 border-dashed border-white/15 flex flex-col items-center justify-center text-center min-h-[190px]">
+          <div class="w-10 h-10 rounded-xl bg-teal-400/10 border border-teal-400/25 flex items-center justify-center text-teal-300 mb-3">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
+            </svg>
+          </div>
+          <h3 class="font-display text-sm font-semibold text-slate-200">Galeri Sertifikasi &amp; Pelatihan Terpilih</h3>
+          <p class="text-xs text-slate-400 mt-1 max-w-xs">
+            Ruang kurasi siap diisi bertahap untuk sertifikat kompetensi, pelatihan, dan kegiatan akademik lainnya.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         9. KONTAK (CONTACT)
+    ========================================================== -->
+    <section id="kontak" class="pt-12 pb-24 reveal">
+      <div class="glow-frame rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-[#101522] via-[#0c101a] to-[#080a10] text-center">
+        <span class="text-xs font-semibold uppercase tracking-[0.2em] text-amber-400">08 / Kolaborasi &amp; Diskusi</span>
+        <h2 class="font-display text-2xl sm:text-4xl font-bold text-white mt-2">Kontak</h2>
+
+        <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto mt-4 leading-relaxed">
+          Terbuka untuk diskusi akademik, kolaborasi penulisan/riset, proyek seni visual, maupun kesempatan lainnya. Silakan hubungi saya langsung melalui email:
+        </p>
+
+        <div class="mt-6 inline-flex flex-col sm:flex-row items-center gap-3">
+          <a href="mailto:andhikageovanieputra@gmail.com"
+             class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl text-sm font-semibold text-slate-950 btn-glow">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+            </svg>
+            <span>andhikageovanieputra@gmail.com</span>
+          </a>
+
+          <button id="copyEmailBtn" type="button"
+                  class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl text-sm font-medium text-slate-200 border border-white/15 bg-white/[0.04] hover:border-teal-400/50 hover:text-teal-200 transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75" />
+            </svg>
+            <span>Salin Alamat Email</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       FOOTER
+  ========================================================== -->
+  <footer class="border-t border-white/[0.07] py-8 text-center text-xs text-slate-500">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p>© 2026 Andhika Geovanie Putra. Hak Cipta Dilindungi.</p>
+      <p class="text-slate-400">Pendidikan Agama Islam • Seni Rupa • Riset Ilmiah</p>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       MODAL PRATINJAU SERTIFIKAT TSCS 4 (TANPA INPUT UNGGAH)
+  ========================================================== -->
+  <div id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle"
+       class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-md">
+    <div class="glow-frame w-full max-w-2xl rounded-3xl bg-[#0d1018] p-5 sm:p-7 relative max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between gap-4 pb-4 border-b border-white/10">
+        <div>
+          <span class="text-[11px] font-semibold uppercase tracking-wider text-amber-300">Dokumen Akademik</span>
+          <h3 id="certModalTitle" class="font-display text-lg sm:text-xl font-bold text-white">
+            Sertifikat Presenter — TSCS 4 (2025)
+          </h3>
+        </div>
+        <button id="closeCertModalBtn" type="button" aria-label="Tutup Modal Sertifikat"
+                class="p-2.5 rounded-xl border border-white/10 bg-white/5 text-slate-300 hover:text-white hover:border-amber-400/40 transition">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Pratinjau Gambar Sertifikat Statis -->
+      <div class="mt-5">
+        <img id="certPreviewImg"
+             src="sertifikat.jpg"
+             alt="Sertifikat Presenter TSCS 4 — Andhika Geovanie Putra"
+             onerror="this.classList.add('hidden'); document.getElementById('certPreviewFallback').classList.remove('hidden');"
+             class="w-full max-h-[70vh] object-contain mx-auto rounded-2xl border border-amber-400/30 shadow-lg" />
+
+        <!-- Fallback Jika File sertifikat-tscs4.jpg Belum Ditempatkan -->
+        <div id="certPreviewFallback" class="hidden rounded-2xl border border-amber-400/35 bg-[radial-gradient(circle_at_top,rgba(245,158,11,0.14),transparent_65%),linear-gradient(145deg,#121726,#0a0d14)] p-6 sm:p-8 text-center">
+          <div class="border border-amber-400/20 rounded-xl p-5 sm:p-7">
+            <p class="text-[11px] uppercase tracking-[0.25em] text-amber-300 font-semibold">Certificate of Presentation</p>
+            <h4 class="font-display text-xl sm:text-2xl font-bold text-white mt-2">
+              Tarbiyah Suska Conference Series 4 (TSCS 4)
+            </h4>
+            <p class="text-xs text-slate-400 mt-1">November 2025</p>
+
+            <div class="my-5 h-px bg-gradient-to-r from-transparent via-amber-400/40 to-transparent"></div>
+
+            <p class="text-xs text-slate-300">Diberikan kepada:</p>
+            <p class="font-display text-lg sm:text-xl font-bold text-amber-300 mt-1">Andhika Geovanie Putra</p>
+            <p class="text-xs text-slate-300 mt-3 max-w-md mx-auto leading-relaxed">
+              Sebagai <strong>Presenter</strong> dengan makalah bertema filsafat aliran <em>perennialism</em> dan <em>reconstructionism</em> dalam membentuk karakter Gen Z.
+            </p>
+            <p class="text-[11px] text-slate-400 mt-4">
+              Letakkan file <span class="text-amber-300">sertifikat-tscs4.jpg</span> di folder yang sama dengan <span class="text-amber-300">index.html</span> untuk menampilkan gambar sertifikat.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       NOTIFIKASI TOAST
+  ========================================================== -->
+  <div id="toast" role="status" aria-live="polite"
+       class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-2xl border border-teal-400/40 bg-[#0d131d]/95 text-teal-200 text-xs font-medium shadow-[0_0_25px_rgba(45,212,191,0.25)] backdrop-blur-xl">
+    <span class="w-2 h-2 rounded-full bg-teal-400"></span>
+    <span id="toastMessage">Alamat email berhasil disalin!</span>
+  </div>
+
+  <script>
+    /**
+     * Mengatur interaksi UI utama: menu mobile, notifikasi toast, penyalinan email,
+     * filter kategori pengalaman, modal sertifikat TSCS 4, dan animasi reveal scroll.
+     */
+    (function () {
+      try {
+        // 1. Toggle menu navigasi pada layar mobile
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        if (mobileMenuBtn && mobileMenu) {
+          mobileMenuBtn.addEventListener('click', function () {
+            mobileMenu.classList.toggle('hidden');
+          });
+
+          document.querySelectorAll('.mobile-link').forEach(function (link) {
+            link.addEventListener('click', function () {
+              mobileMenu.classList.add('hidden');
+            });
+          });
+        }
+
+        // 2. Notifikasi toast sementara tanpa alert()
+        const toast = document.getElementById('toast');
+        const toastMessage = document.getElementById('toastMessage');
+        let toastTimer = null;
+
+        function showToast(message) {
+          if (!toast || !toastMessage) return;
+          toastMessage.textContent = message;
+          toast.classList.remove('hidden');
+          toast.classList.add('flex');
+          clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toast.classList.add('hidden');
+            toast.classList.remove('flex');
+          }, 3000);
+        }
+
+        // 3. Salin alamat email ke clipboard dengan fallback execCommand
+        const copyEmailBtn = document.getElementById('copyEmailBtn');
+        if (copyEmailBtn) {
+          copyEmailBtn.addEventListener('click', function () {
+            const emailText = 'andhikageovanieputra@gmail.com';
+            const tempInput = document.createElement('input');
+            tempInput.value = emailText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast('Alamat email berhasil disalin: ' + emailText);
+          });
+        }
+
+        // 4. Filter kategori pengalaman
+        const expTabs = document.querySelectorAll('.exp-tab');
+        const expCards = document.querySelectorAll('.exp-card');
+
+        expTabs.forEach(function (tab) {
+          tab.addEventListener('click', function () {
+            const selectedFilter = tab.getAttribute('data-filter');
+
+            expTabs.forEach(function (t) {
+              t.classList.remove('active', 'border-amber-400/50', 'bg-amber-400/15', 'text-amber-200', 'font-semibold');
+              t.classList.add('border-white/10', 'bg-white/[0.03]', 'text-slate-300', 'font-medium');
+            });
+
+            tab.classList.add('active', 'border-amber-400/50', 'bg-amber-400/15', 'text-amber-200', 'font-semibold');
+            tab.classList.remove('border-white/10', 'bg-white/[0.03]', 'text-slate-300', 'font-medium');
+
+            expCards.forEach(function (card) {
+              const categories = (card.getAttribute('data-category') || '').split(' ');
+              if (selectedFilter === 'all' || categories.indexOf(selectedFilter) !== -1) {
+                card.classList.remove('hidden');
+              } else {
+                card.classList.add('hidden');
+              }
+            });
+          });
+        });
+
+        // 5. Kontrol modal pratinjau sertifikat TSCS 4
+        const certModal = document.getElementById('certModal');
+        const openCertModalBtn = document.getElementById('openCertModalBtn');
+        const closeCertModalBtn = document.getElementById('closeCertModalBtn');
+
+        function openCertificateModal() {
+          if (!certModal) return;
+          certModal.classList.remove('hidden');
+          certModal.classList.add('flex');
+        }
+
+        function closeCertificateModal() {
+          if (!certModal) return;
+          certModal.classList.add('hidden');
+          certModal.classList.remove('flex');
+        }
+
+        window.openCertificateModal = openCertificateModal;
+
+        if (openCertModalBtn) {
+          openCertModalBtn.addEventListener('click', openCertificateModal);
+        }
+
+        if (closeCertModalBtn) {
+          closeCertModalBtn.addEventListener('click', closeCertificateModal);
+        }
+
+        if (certModal) {
+          certModal.addEventListener('click', function (event) {
+            if (event.target === certModal) {
+              closeCertificateModal();
+            }
+          });
+        }
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape' && certModal && !certModal.classList.contains('hidden')) {
+            closeCertificateModal();
+          }
+        });
+
+        // 6. Animasi kemunculan halus saat elemen masuk viewport
+        const revealElements = document.querySelectorAll('.reveal');
+        if ('IntersectionObserver' in window) {
+          const observer = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.1 });
+
+          revealElements.forEach(function (el) {
+            observer.observe(el);
+          });
+        } else {
+          revealElements.forEach(function (el) {
+            el.classList.add('visible');
+          });
+        }
+      } catch (err) {
+        console.error('Terjadi kesalahan saat menginisialisasi halaman:', err);
+      }
+    })();
+  </script>
+</body>
+</html>
